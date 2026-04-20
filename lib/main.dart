@@ -32,6 +32,9 @@ class Whatsapp extends StatelessWidget {
           filled: true,
           isDense: true,
           fillColor: AppColors.grey_1,
+        ),
+        popupMenuTheme: PopupMenuThemeData(
+          color: AppColors.grey_1
         )
       ),
       home: ShellScreen(),
