@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_tabler_icons/flutter_tabler_icons.dart';
+import 'package:whatsapp/colors.dart';
 import 'package:whatsapp/widgets/appbar_widget.dart';
 import 'package:whatsapp/widgets/chat_bubble_widget.dart';
 import 'package:whatsapp/widgets/floating_button_widget.dart';
@@ -79,10 +80,38 @@ class ChatScreen extends StatelessWidget {
               imageURL:
                   'https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.AMCbQhjTOm5w0N6zNscCnAHaGL%3Fpid%3DApi&f=1&ipt=678a39a734edcd8c87dcec18feb6cbe3ff0b7233293b234f4cc25e5b5c65bb5a&ipo=images',
             ),
+
+            Padding(
+              padding: const EdgeInsets.all(10),
+              child: Text.rich(
+                TextSpan(
+                  text: "Your personal messages are not ",
+                  style: const TextStyle(
+                    fontSize: 12,
+                    fontWeight: FontWeight.w500,
+                    color: AppColors.grey,
+                  ),
+                  children: [
+                    TextSpan(
+                      text: "end-to-end encrypted.",
+                      style: const TextStyle(
+                        color: AppColors.green,
+                        fontWeight:
+                            FontWeight.bold,
+                      ),
+                    ),
+                  ],
+                ),
+                textAlign: TextAlign.center,
+              ),
+            ),
           ],
         ),
       ),
-      floatingActionButton: FloatingButtonWidget(heroTag: "chat_button", icon: TablerIcons.message_2_plus),
+      floatingActionButton: FloatingButtonWidget(
+        heroTag: "chat_button",
+        icon: TablerIcons.message_2_plus,
+      ),
     );
   }
 }
