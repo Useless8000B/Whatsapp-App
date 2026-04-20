@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:whatsapp/colors.dart';
 
 class SettingsBubbleWidget extends StatelessWidget {
   final IconData icon;
@@ -18,7 +19,7 @@ class SettingsBubbleWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: Icon(icon),
-      title: Text(title),
+      title: Text(title, style: TextStyle(color: AppColors.white),),
       subtitle: Text(subtitle),
       hoverColor: Colors.white10,
     );
