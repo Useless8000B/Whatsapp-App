@@ -19,7 +19,13 @@ class SettingsBubbleWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: Icon(icon),
-      title: Text(title, style: TextStyle(color: AppColors.white),),
+      title: Text(
+        title,
+        style: TextStyle(
+          color: AppColors.white,
+          fontWeight: FontWeight.w500
+        ),
+      ),
       subtitle: Text(subtitle),
       hoverColor: Colors.white10,
     );
