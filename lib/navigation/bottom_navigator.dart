@@ -19,6 +19,7 @@ class BottomNavigatorWidget extends StatelessWidget {
       height: 70,
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
+      indicatorColor: const Color.fromARGB(255, 18, 40, 19),
 
       destinations: const [
         NavigationDestination(
